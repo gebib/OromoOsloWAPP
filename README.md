@@ -1,6 +1,6 @@
 # Oromo Oslo (IHOO)
 
-Freelance web app (Angular + Firebase) from 08/2018 – 04/2019.
+Freelance web app (Angular + Firebase) from 08/2018 - 04/2019.
 
 Generated with Angular CLI 1.7.4.
 
